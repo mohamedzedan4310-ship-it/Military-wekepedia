@@ -1,0 +1,4 @@
+:root { --primary: #c62828; --bg: #0a0a0a; }
+body { background-color: var(--bg); color: #fff; font-family: 'Cairo', sans-serif; }
+.weapon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; }
+.weapon-card { border: 1px solid #333; padding: 20px; border-radius: 10px; background: #111; }
